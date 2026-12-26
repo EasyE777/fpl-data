@@ -1,8 +1,8 @@
 {
-  "fetched_at": "2026-12-26T09:45:25+00:00",
-  "current_event": 16,
-  "next_event": 17,
-  "next_deadline_utc": "2026-12-26T11:00:00Z",
+  "fetched_at": "2026-12-26T16:16:29+00:00",
+  "current_event": 17,
+  "next_event": 18,
+  "next_deadline_utc": "2026-12-29T18:00:00Z",
   "player_count": 686,
-  "injured_or_doubtful": 211
+  "injured_or_doubtful": 208
 }
